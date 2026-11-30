@@ -1,0 +1,26 @@
+{
+  "hp": {
+    "lr": 0.0013752116138839364,
+    "ent_start": 0.0031033271410522223,
+    "gamma": 0.99,
+    "gae_lambda": 0.97,
+    "clip_eps": 0.1,
+    "epochs": 8,
+    "rollout_len": 2048,
+    "batch_size": 512,
+    "hidden": 64,
+    "lr_final_frac": 1.0,
+    "log_std_init": -0.5,
+    "ent_end": 0.00031033271410522224,
+    "algo": "mappo",
+    "share": true
+  },
+  "env": {
+    "target_scale": 1.5,
+    "particle_radius_nm": 300.0
+  },
+  "selected_by": "tune3d.py: random search, stage 2 mean validation success",
+  "trial": 15,
+  "val_success_mean": 0.900462962962963,
+  "val_success_std": 0.020833333333333315
+}

@@ -1,0 +1,43 @@
+Density: 1.06
+Viscosity: 0.04
+
+Number of Timesteps: 2010
+Time Step Size: 0.001
+
+Number of Timesteps between Restarts: 1
+Number of Force Surfaces: 1
+Surface ID's for Force Calculation: 0
+Force Calculation Method: Velocity Based
+Print Average Solution: True
+Print Error Indicators: False
+
+Time Varying Boundary Conditions From File: True
+
+Step Construction: 0 1 0 1 0 1 0 1 0 1
+
+Number of Resistance Surfaces: 12
+List of Resistance Surfaces: 3 4 5 6 7 8 9 10 11 12 13 14
+Resistance Values: 790696.0 906811.0 790466.0 978494.0 695135.0 694922.0 1235460.0 623367.0 615575.0 308851.0 790650.0 1779430.0 
+
+Pressure Coupling: Implicit
+Number of Coupled Surfaces: 13
+
+Backflow Stabilization Coefficient: 0.2
+Residual Control: True
+Residual Criteria: 0.01
+Residual Tolerance: 1.0e12
+Minimum Required Iterations: 3
+svLS Type: NS
+Number of Krylov Vectors per GMRES Sweep: 300
+Number of Solves per Left-hand-side Formation: 1
+Tolerance on Momentum Equations: 0.01
+Tolerance on Continuity Equations: 0.01
+Tolerance on svLS NS Solver: 0.01
+Maximum Number of Iterations for svLS NS Solver: 10
+Maximum Number of Iterations for svLS Momentum Loop: 10
+Maximum Number of Iterations for svLS Continuity Loop: 400
+Time Integration Rule: Second Order
+Time Integration Rho Infinity: 0.5
+Flow Advection Form: Convective
+Quadrature Rule on Interior: 2
+Quadrature Rule on Boundary: 3

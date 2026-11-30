@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<format version="1.0" />
+<contourgroup path_name="lc1_sub2_dest" path_id="102" reslice_size="5" point_2D_display_size="" point_size="">
+    <timestep id="0">
+        <lofting_parameters method="nurbs" sampling="60" sample_per_seg="12" use_linear_sample="1" linear_multiplier="10" use_fft="0" num_modes="20" u_degree="2" v_degree="2" u_knot_type="derivative" v_knot_type="average" u_parametric_type="centripetal" v_parametric_type="chord" />
+        <contour id="0" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="11">
+                <pos x="-5.606752" y="-1.129658" z="-20.115162" />
+                <tangent x="-0.331676" y="0.217517" z="-0.917974" />
+                <rotation x="0" y="0.973056" z="0.230569" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.6277521455528" y="-1.10047077013219" z="-20.1006583615547" />
+                <point id="1" x="-5.59023397176787" y="-1.06295259634726" z="-20.1053241115663" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.52453" y="-1.09436" z="-20.136499" />
+                <point id="1" x="-5.53093" y="-1.12522" z="-20.1415" />
+                <point id="2" x="-5.54563" y="-1.15518" z="-20.143299" />
+                <point id="3" x="-5.56653" y="-1.18106" z="-20.1418" />
+                <point id="4" x="-5.59233" y="-1.19928" z="-20.136801" />
+                <point id="5" x="-5.62133" y="-1.20746" z="-20.1283" />
+                <point id="6" x="-5.65143" y="-1.20522" z="-20.116899" />
+                <point id="7" x="-5.67963" y="-1.19382" z="-20.104" />
+                <point id="8" x="-5.70333" y="-1.17492" z="-20.091" />
+                <point id="9" x="-5.72043" y="-1.15008" z="-20.078899" />
+                <point id="10" x="-5.72973" y="-1.12097" z="-20.0686" />
+                <point id="11" x="-5.72993" y="-1.08984" z="-20.061199" />
+                <point id="12" x="-5.72033" y="-1.05943" z="-20.0574" />
+                <point id="13" x="-5.70163" y="-1.03246" z="-20.0578" />
+                <point id="14" x="-5.67633" y="-1.01127" z="-20.061899" />
+                <point id="15" x="-5.64773" y="-0.99788" z="-20.069099" />
+                <point id="16" x="-5.61823" y="-0.9939" z="-20.0788" />
+                <point id="17" x="-5.58953" y="-0.99999" z="-20.090599" />
+                <point id="18" x="-5.56313" y="-1.01532" z="-20.1038" />
+                <point id="19" x="-5.54173" y="-1.03771" z="-20.1168" />
+                <point id="20" x="-5.52813" y="-1.06469" z="-20.128099" />
+            </contour_points>
+        </contour>
+        <contour id="1" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="24">
+                <pos x="-5.754422" y="-1.056431" z="-20.769745" />
+                <tangent x="-0.126953" y="0.11484" z="-0.985238" />
+                <rotation x="0" y="0.993275" z="0.115777" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.8078572418432" y="-1.00741620272529" z="-20.7571463958369" />
+                <point id="1" x="-5.7743875281758" y="-0.97394648905789" z="-20.7575578889398" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.71173" y="-1.01403" z="-20.7703" />
+                <point id="1" x="-5.72153" y="-1.05769" z="-20.774099" />
+                <point id="2" x="-5.74873" y="-1.08824" z="-20.7742" />
+                <point id="3" x="-5.79023" y="-1.10114" z="-20.770399" />
+                <point id="4" x="-5.83543" y="-1.09796" z="-20.7642" />
+                <point id="5" x="-5.87273" y="-1.0789" z="-20.757099" />
+                <point id="6" x="-5.89673" y="-1.04442" z="-20.75" />
+                <point id="7" x="-5.90493" y="-1.00058" z="-20.7439" />
+                <point id="8" x="-5.89453" y="-0.95794" z="-20.7402" />
+                <point id="9" x="-5.86623" y="-0.92664" z="-20.7402" />
+                <point id="10" x="-5.82543" y="-0.91285" z="-20.7439" />
+                <point id="11" x="-5.78073" y="-0.91699" z="-20.750099" />
+                <point id="12" x="-5.74243" y="-0.93647" z="-20.757299" />
+                <point id="13" x="-5.71863" y="-0.96996" z="-20.764299" />
+            </contour_points>
+        </contour>
+        <contour id="2" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="45">
+                <pos x="-5.780377" y="-0.606021" z="-21.859794" />
+                <tangent x="0.017458" y="0.614296" z="-0.788883" />
+                <rotation x="0" y="0.789003" z="0.614389" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.71666566121528" y="-0.501442556582189" z="-21.7769497860921" />
+                <point id="1" x="-5.68756590996846" y="-0.472342805335364" z="-21.7536460968895" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.61993" y="-0.50152" z="-21.774799" />
+                <point id="1" x="-5.62223" y="-0.52683" z="-21.7946" />
+                <point id="2" x="-5.63053" y="-0.55028" z="-21.813" />
+                <point id="3" x="-5.64593" y="-0.56991" z="-21.8286" />
+                <point id="4" x="-5.66913" y="-0.58396" z="-21.840099" />
+                <point id="5" x="-5.69883" y="-0.59122" z="-21.846399" />
+                <point id="6" x="-5.73173" y="-0.59123" z="-21.847099" />
+                <point id="7" x="-5.76253" y="-0.58409" z="-21.8423" />
+                <point id="8" x="-5.78653" y="-0.57033" z="-21.8321" />
+                <point id="9" x="-5.80163" y="-0.5509" z="-21.817301" />
+                <point id="10" x="-5.80903" y="-0.52728" z="-21.799101" />
+                <point id="11" x="-5.81123" y="-0.5015" z="-21.778999" />
+                <point id="12" x="-5.80953" y="-0.47584" z="-21.759001" />
+                <point id="13" x="-5.80273" y="-0.45245" z="-21.7407" />
+                <point id="14" x="-5.78823" y="-0.43302" z="-21.725201" />
+                <point id="15" x="-5.76483" y="-0.41894" z="-21.713699" />
+                <point id="16" x="-5.73433" y="-0.41137" z="-21.707199" />
+                <point id="17" x="-5.70173" y="-0.41117" z="-21.706301" />
+                <point id="18" x="-5.67193" y="-0.41857" z="-21.711399" />
+                <point id="19" x="-5.64843" y="-0.43291" z="-21.722" />
+                <point id="20" x="-5.63243" y="-0.45274" z="-21.737101" />
+                <point id="21" x="-5.62323" y="-0.47622" z="-21.755199" />
+            </contour_points>
+        </contour>
+        <contour id="3" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="55">
+                <pos x="-5.781397" y="-0.24962" z="-22.269776" />
+                <tangent x="-0.021624" y="0.704153" z="-0.709719" />
+                <rotation x="0" y="0.709885" z="0.704317" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.76754100999481" y="-0.166639959366837" z="-22.1878689034948" />
+                <point id="1" x="-5.74225185868402" y="-0.141350808056048" z="-22.1635486032703" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.77033" y="-0.23986" z="-22.260401" />
+                <point id="1" x="-5.80193" y="-0.2326" z="-22.2523" />
+                <point id="2" x="-5.82863" y="-0.21796" z="-22.2369" />
+                <point id="3" x="-5.84723" y="-0.19846" z="-22.216999" />
+                <point id="4" x="-5.85623" y="-0.17576" z="-22.194201" />
+                <point id="5" x="-5.85553" y="-0.15162" z="-22.1703" />
+                <point id="6" x="-5.84553" y="-0.12862" z="-22.1478" />
+                <point id="7" x="-5.82583" y="-0.10961" z="-22.129499" />
+                <point id="8" x="-5.79693" y="-0.09707" z="-22.118" />
+                <point id="9" x="-5.76303" y="-0.09309" z="-22.115101" />
+                <point id="10" x="-5.73123" y="-0.09895" z="-22.121799" />
+                <point id="11" x="-5.70703" y="-0.1139" z="-22.1374" />
+                <point id="12" x="-5.69093" y="-0.13488" z="-22.158701" />
+                <point id="13" x="-5.68163" y="-0.15831" z="-22.182199" />
+                <point id="14" x="-5.67973" y="-0.18204" z="-22.205799" />
+                <point id="15" x="-5.68823" y="-0.20491" z="-22.2283" />
+                <point id="16" x="-5.70833" y="-0.22459" z="-22.2472" />
+                <point id="17" x="-5.73743" y="-0.23723" z="-22.258801" />
+            </contour_points>
+        </contour>
+        <contour id="4" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="65">
+                <pos x="-5.78629" y="0.074358" z="-22.535071" />
+                <tangent x="0.037715" y="0.847147" z="-0.530018" />
+                <rotation x="0" y="0.530395" z="0.84775" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.8362152673184" y="0.119230995546086" z="-22.46690144331" />
+                <point id="1" x="-5.81448264224009" y="0.140963620624401" z="-22.4306189508436" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.74083" y="0.11493" z="-22.466999" />
+                <point id="1" x="-5.74593" y="0.0982" z="-22.494101" />
+                <point id="2" x="-5.75893" y="0.0836" z="-22.5184" />
+                <point id="3" x="-5.78023" y="0.07318" z="-22.536501" />
+                <point id="4" x="-5.80873" y="0.06763" z="-22.5474" />
+                <point id="5" x="-5.84083" y="0.06656" z="-22.551399" />
+                <point id="6" x="-5.87183" y="0.06985" z="-22.548401" />
+                <point id="7" x="-5.89823" y="0.07804" z="-22.537201" />
+                <point id="8" x="-5.91843" y="0.0911" z="-22.5177" />
+                <point id="9" x="-5.93113" y="0.10733" z="-22.492701" />
+                <point id="10" x="-5.93443" y="0.12402" z="-22.4662" />
+                <point id="11" x="-5.92743" y="0.13927" z="-22.441401" />
+                <point id="12" x="-5.91113" y="0.15267" z="-22.4188" />
+                <point id="13" x="-5.88823" y="0.16399" z="-22.399099" />
+                <point id="14" x="-5.86123" y="0.17183" z="-22.3846" />
+                <point id="15" x="-5.83183" y="0.17411" z="-22.378901" />
+                <point id="16" x="-5.80183" y="0.16985" z="-22.3836" />
+                <point id="17" x="-5.77493" y="0.16011" z="-22.3972" />
+                <point id="18" x="-5.75473" y="0.14689" z="-22.416901" />
+                <point id="19" x="-5.74343" y="0.13158" z="-22.440599" />
+            </contour_points>
+        </contour>
+        <contour id="5" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="71">
+                <pos x="-5.765621" y="0.307679" z="-22.662776" />
+                <tangent x="0.092739" y="0.893089" z="-0.440218" />
+                <rotation x="0" y="0.442123" z="0.896954" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.82122987290054" y="0.327951993215564" z="-22.6333622187065" />
+                <point id="1" x="-5.80481813861029" y="0.344363727505822" z="-22.5966096388667" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.73113" y="0.31666" z="-22.6373" />
+                <point id="1" x="-5.74263" y="0.2995" z="-22.6745" />
+                <point id="2" x="-5.77433" y="0.29029" z="-22.6999" />
+                <point id="3" x="-5.81743" y="0.28922" z="-22.7111" />
+                <point id="4" x="-5.85903" y="0.296" z="-22.7061" />
+                <point id="5" x="-5.89273" y="0.31057" z="-22.683701" />
+                <point id="6" x="-5.91173" y="0.32941" z="-22.6495" />
+                <point id="7" x="-5.90823" y="0.34774" z="-22.6115" />
+                <point id="8" x="-5.88413" y="0.36184" z="-22.5779" />
+                <point id="9" x="-5.84743" y="0.36788" z="-22.557899" />
+                <point id="10" x="-5.80413" y="0.36432" z="-22.556" />
+                <point id="11" x="-5.76423" y="0.35329" z="-22.569901" />
+                <point id="12" x="-5.73883" y="0.33664" z="-22.5984" />
+            </contour_points>
+        </contour>
+        <contour id="6" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="82">
+                <pos x="-5.755512" y="0.859842" z="-22.918715" />
+                <tangent x="-0.069191" y="0.906897" z="-0.415633" />
+                <rotation x="0" y="0.416631" z="0.909076" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.77650132283849" y="0.864228614142256" z="-22.9056494362868" />
+                <point id="1" x="-5.76236330295426" y="0.878366634026491" z="-22.8771543358372" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.71373" y="0.84254" z="-22.9634" />
+                <point id="1" x="-5.74783" y="0.83592" z="-22.9722" />
+                <point id="2" x="-5.78443" y="0.83492" z="-22.9683" />
+                <point id="3" x="-5.81813" y="0.83771" z="-22.9566" />
+                <point id="4" x="-5.84683" y="0.84505" z="-22.935801" />
+                <point id="5" x="-5.86343" y="0.85746" z="-22.906" />
+                <point id="6" x="-5.85973" y="0.87216" z="-22.8745" />
+                <point id="7" x="-5.83703" y="0.88501" z="-22.850201" />
+                <point id="8" x="-5.80383" y="0.8931" z="-22.8381" />
+                <point id="9" x="-5.76793" y="0.89512" z="-22.839701" />
+                <point id="10" x="-5.73463" y="0.89141" z="-22.8533" />
+                <point id="11" x="-5.70793" y="0.88302" z="-22.875999" />
+                <point id="12" x="-5.69233" y="0.87044" z="-22.906099" />
+                <point id="13" x="-5.69323" y="0.85536" z="-22.9389" />
+            </contour_points>
+        </contour>
+        <contour id="7" type="Contour" method="Legacy" closed="true" min_control_number="2" max_control_number="2" subdivision_type="0" subdivision_number="0" subdivision_spacing="0">
+            <path_point id="88">
+                <pos x="-5.780184" y="1.105659" z="-23.031463" />
+                <tangent x="-0.109753" y="0.903348" z="-0.414627" />
+                <rotation x="0" y="0.417147" z="0.908839" />
+            </path_point>
+            <control_points>
+                <point id="0" x="-5.61851332571227" y="1.113358270606353" z="-23.0574833045423" />
+                <point id="1" x="-5.60371967047383" y="1.128151925844791" z="-23.0291682868784" />
+            </control_points>
+            <contour_points>
+                <point id="0" x="-5.54763" y="1.11704" z="-23.068199" />
+                <point id="1" x="-5.55893" y="1.10394" z="-23.0938" />
+                <point id="2" x="-5.57363" y="1.09261" z="-23.114599" />
+                <point id="3" x="-5.59593" y="1.08276" z="-23.1301" />
+                <point id="4" x="-5.62553" y="1.07496" z="-23.139299" />
+                <point id="5" x="-5.65513" y="1.07157" z="-23.1388" />
+                <point id="6" x="-5.67783" y="1.07477" z="-23.1259" />
+                <point id="7" x="-5.69123" y="1.08412" z="-23.1019" />
+                <point id="8" x="-5.69623" y="1.09676" z="-23.073099" />
+                <point id="9" x="-5.69323" y="1.10999" z="-23.045" />
+                <point id="10" x="-5.68233" y="1.12272" z="-23.020201" />
+                <point id="11" x="-5.66483" y="1.13459" z="-22.999001" />
+                <point id="12" x="-5.64193" y="1.14464" z="-22.983101" />
+                <point id="13" x="-5.61373" y="1.1514" z="-22.975901" />
+                <point id="14" x="-5.58213" y="1.15371" z="-22.9792" />
+                <point id="15" x="-5.55453" y="1.15095" z="-22.9925" />
+                <point id="16" x="-5.53943" y="1.14301" z="-23.0138" />
+                <point id="17" x="-5.53903" y="1.13091" z="-23.0403" />
+            </contour_points>
+        </contour>
+    </timestep>
+</contourgroup>

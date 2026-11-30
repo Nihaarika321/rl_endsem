@@ -1,0 +1,4 @@
+trial,is_reference,hp_lr,hp_gamma,hp_batch_size,hp_buffer_size,hp_target_update,hp_eps_anneal_steps,hp_eps_end,hp_hidden,hp_mixing_embed,hp_train_every,hp_n_step,hp_algo,hp_share,val_success_mean,val_success_std,per_seed,val_agent_collision_mean
+8,False,0.0003929162859354212,0.995,256,200000,500,50000,0.1,64,32,4,5,qmix,True,0.6990740740740742,0.004629629629629595,"[0.704, 0.694]",0.07407407407407407
+16,False,0.000846104351498855,0.995,512,200000,200,50000,0.1,64,64,4,10,qmix,True,0.2523148148148148,0.025462962962962965,"[0.278, 0.227]",0.013888888888888888
+18,False,0.0006336954352071811,0.99,512,200000,200,100000,0.05,128,32,1,10,qmix,True,0.08796296296296297,0.08796296296296297,"[0.0, 0.176]",0.0

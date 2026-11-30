@@ -1,0 +1,27 @@
+{
+  "hp": {
+    "gamma": 0.995,
+    "batch_size": 256,
+    "buffer_size": 200000,
+    "eps_anneal_steps": 50000,
+    "eps_end": 0.1,
+    "train_every": 4,
+    "hidden": 64,
+    "mixing_embed": 32,
+    "lr": 0.00019661349194363564,
+    "target_update": 2000,
+    "n_step": 5,
+    "huber": false,
+    "max_grad_norm": 10.0,
+    "algo": "qmix",
+    "share": true
+  },
+  "env": {
+    "target_scale": 1.5,
+    "particle_radius_nm": 300.0
+  },
+  "selected_by": "tune3d.py: random search (qmix2), stage 2 mean minus std of validation success",
+  "trial": 9,
+  "val_success_mean": 0.8379629629629629,
+  "val_success_std": 0.026460537344880006
+}

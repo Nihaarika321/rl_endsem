@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<format version="1.0" />
+<contourgroup path_name="" path_id="-1" reslice_size="5" point_2D_display_size="" point_size="">
+    <timestep id="0">
+        <lofting_parameters method="nurbs" sampling="60" sample_per_seg="12" use_linear_sample="1" linear_multiplier="10" use_fft="0" num_modes="20" u_degree="2" v_degree="2" u_knot_type="derivative" v_knot_type="average" u_parametric_type="centripetal" v_parametric_type="chord" />
+    </timestep>
+</contourgroup>

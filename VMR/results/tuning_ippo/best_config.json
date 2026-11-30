@@ -1,0 +1,24 @@
+{
+  "hp": {
+    "lr": 0.00010798421064319593,
+    "ent_start": 0.015715964080640767,
+    "gamma": 0.995,
+    "gae_lambda": 0.9,
+    "clip_eps": 0.1,
+    "epochs": 3,
+    "rollout_len": 2048,
+    "batch_size": 128,
+    "hidden": 128,
+    "lr_final_frac": 0.1,
+    "log_std_init": -0.5,
+    "ent_end": 0.0015715964080640766
+  },
+  "env": {
+    "target_scale": 1.5,
+    "particle_radius_nm": 300.0
+  },
+  "selected_by": "tune3d.py: random search, stage 2 mean validation success",
+  "trial": 18,
+  "val_success_mean": 0.8287037037037037,
+  "val_success_std": 0.00462962962962965
+}

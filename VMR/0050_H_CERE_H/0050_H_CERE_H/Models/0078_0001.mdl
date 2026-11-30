@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<format version="1.0" />
+<model type="PolyData">
+    <timestep id="0">
+        <model_element type="PolyData" num_sampling="0">
+            <faces>
+                <face id="0" name="inflow" type="cap" color1="0.0" color2="0.0" color3="0.5" visible="true" opacity="1" />
+                <face id="0" name="inflow_2" type="cap" color1="0.0" color2="0.0" color3="0.820855614973262" visible="true" opacity="1" />
+                <face id="1" name="wall" type="wall" color1="0.0" color2="0.06470588235294118" color3="1.0" visible="true" opacity="1" />
+                <face id="10" name="outlet_9" type="cap" color1="0.0" color2="0.34705882352941175" color3="1.0" visible="true" opacity="1" />
+                <face id="11" name="outlet_10" type="cap" color1="0.0" color2="0.6450980392156863" color3="1.0" visible="true" opacity="1" />
+                <face id="12" name="outlet_11" type="cap" color1="0.022137887413029723" color2="0.9274509803921569" color3="0.9456040480708413" visible="true" opacity="1" />
+                <face id="13" name="outlet_12" type="cap" color1="0.24984187223276405" color2="1.0" color3="0.717900063251107" visible="true" opacity="1" />
+                <face id="14" name="outlet_13" type="cap" color1="0.4901960784313725" color2="1.0" color3="0.4775458570524984" visible="true" opacity="1" />
+                <face id="3" name="outlet_2" type="cap" color1="0.7179000632511068" color2="1.0" color3="0.2498418722327641" visible="true" opacity="1" />
+                <face id="4" name="outlet_3" type="cap" color1="0.9456040480708408" color2="0.9883805374001459" color3="0.022137887413030133" visible="true" opacity="1" />
+                <face id="5" name="outlet_4" type="cap" color1="1.0" color2="0.7269426289034134" color3="0.0" visible="true" opacity="1" />
+                <face id="6" name="outlet_5" type="cap" color1="1.0" color2="0.4509803921568629" color3="0.0" visible="true" opacity="1" />
+                <face id="7" name="outlet_6" type="cap" color1="1.0" color2="0.18954248366013093" color3="0.0" visible="true" opacity="1" />
+                <face id="8" name="outlet_7" type="cap" color1="0.8208556149732622" color2="0.0" color3="0.0" visible="true" opacity="1" />
+                <face id="9" name="outlet_8" type="cap" color1="0.5" color2="0.0" color3="0.0" visible="true" opacity="1" />
+            </faces>
+            <blend_radii />
+            <blend_param blend_iters="2" sub_blend_iters="3" cstr_smooth_iters="2" lap_smooth_iters="50" subdivision_iters="1" decimation="0.01" />
+        </model_element>
+    </timestep>
+</model>
